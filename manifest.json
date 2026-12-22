@@ -2,14 +2,14 @@
   "id": "/seniorhub/",
   "name": "Senior Hub",
   "short_name": "Senior Hub",
-  "description": "Senior Hub by Marvel Corp - one simple helper for every day, with big buttons and big words. Your day and your reminders, the people you call, your mail in plain words, a check for scams, your bills and your papers. Every button has a number. Data stays on your phone.",
+  "description": "Senior Hub by Marvel Corp - one simple helper for every day, with big buttons and big words. Your day and your reminders, savings from official places, things to do near you, your circle of people, your mail in plain words, a check for scams, your bills and your papers. Data stays on your phone.",
   "lang": "en-US",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#b9dfe6",
-  "theme_color": "#b9dfe6",
+  "background_color": "#e9f2fc",
+  "theme_color": "#1a3fae",
   "categories": [
     "lifestyle",
     "productivity"
